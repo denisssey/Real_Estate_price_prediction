@@ -42,9 +42,10 @@
 git clone https://github.com/denisssey/Real_estate_price_predictions
 cd Real_estate_price_predictions
 
-# Установка зависимости
+# Установка зависимостей
 pip install pandas numpy scikit-learn matplotlib seaborn scipy openpyxl
 
 # Запустить
 python main.py
 ```
+
